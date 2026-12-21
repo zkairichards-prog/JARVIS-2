@@ -64,6 +64,7 @@ Wake-word detection can run locally. This does not make the entire conversation 
 ### Vision and desktop interaction
 
 - Screen capture and visual question answering.
+- Structured visual explanations: walkthroughs, flows, timelines, tables and comparisons.
 - Webcam capture for supported camera workflows.
 - Application launching and URL opening.
 - Screen inspection and supported UI element discovery.
